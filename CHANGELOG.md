@@ -5,10 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.1.8-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [2.1.8] - 2026-12-11
 ### Changed
 - Update package dependencies.
 
@@ -136,7 +133,7 @@ This is an alpha version! The changes listed here are not final.
 
 * Created as a tool within the monorepo.
 
-[2.1.8-alpha]: https://github.com/Automattic/eslint-changed/compare/2.1.7...2.1.8-alpha
+[2.1.8]: https://github.com/Automattic/eslint-changed/compare/2.1.7...2.1.8
 [2.1.7]: https://github.com/Automattic/eslint-changed/compare/2.1.6...2.1.7
 [2.1.6]: https://github.com/Automattic/eslint-changed/compare/2.1.5...2.1.6
 [2.1.5]: https://github.com/Automattic/eslint-changed/compare/2.1.4...2.1.5
